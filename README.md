@@ -4,13 +4,17 @@
 [![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leopad12121/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
 [![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/leopad12121/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f)
 
-The 3-Minute Barista Cold Brew Concentrate Formula: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from drafted candidates (see `CANDIDATES.md`) and revised once before building.
+A 179-character cold brew concentrate formula, chosen from eight
+drafted candidates and revised once: exact grams, a grind cue anyone
+can repeat, steep time, 1:1 dilution, and one concrete secret —
+never squeeze the filter.
 
-## Run it
+`main.py` writes the formula to `$MAKEFUN_OUTPUT_DIR/entry.txt` and
+reads it back to prove the bytes on disk match the entry exactly.
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
-ls ./out
+cat ./out/entry.txt
 ```
 
 ---
